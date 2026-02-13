@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Posting Page — Phillip Pimenta</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav class="nav">
+        <h1>Posting Page</h1>
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#criar">Criar Post</a>
+        <a class="nav-link" href="#feed">Feed</a>
+    </nav>
+
+    <main id="home" class="container">
+        <header class="hero">
+            <h2>Simulador de Post (API aberta)</h2>
+            <p>
+                Digite um título e um conteúdo, envie e veja o retorno renderizado usando
+                <strong>fetch POST</strong>.
+            </p>
+        </header>
+
+        <section id="criar" class="card">
+            <h3>Criar um post</h3>
+
+            <form id="form-post" class="form">
+                <label class="label" for="titulo">
+                    Título do post
+                    <input id="titulo" name="titulo" type="text" placeholder="Ex: Meu primeiro post!" required />
+                </label>
+
+                <label class="label" for="conteudo">
+                    Conteúdo
+                    <textarea id="conteudo" name="conteudo" rows="5"
+                        placeholder="Escreva aqui o conteúdo do seu post..." required></textarea>
+                </label>
+
+                <button id="btn-enviar" type="submit">Postar</button>
+
+                <p id="status" class="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section id="feed" class="card">
+            <div class="feed-header">
+                <h3>Post renderizado</h3>
+                <a class="to-top" href="#home" aria-label="Voltar ao topo">↑ Topo</a>
+            </div>
+
+            <article class="post">
+                <h2 id="renderizador-titulo">Seu título aparecerá aqui</h2>
+                <p id="renderizador-conteudo">
+                    Seu conteúdo aparecerá aqui depois que você enviar o formulário.
+                </p>
+
+                <div class="meta">
+                    <span id="renderizador-id">ID: —</span>
+                    <span id="renderizador-user">UserId: —</span>
+                </div>
+            </article>
+        </section>
+
+        <footer class="footer">
+            <p>Feito por Phillip Pimenta • API: JSONPlaceholder</p>
+        </footer>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
